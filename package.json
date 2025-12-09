@@ -1,0 +1,80 @@
+{
+  "name": "typed-envs",
+  "version": "0.1.0",
+  "description": "Auto-generate typed, validated configuration from .env files for NestJS, Express, and more",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "typed-envs": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli/index.ts",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "env",
+    "environment",
+    "config",
+    "typescript",
+    "validation",
+    "nestjs",
+    "express",
+    "zod",
+    "dotenv",
+    "configuration"
+  ],
+  "author": "Khaled Esmail",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/khaledesmail/typed-envs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/khaledesmail/typed-envs/issues"
+  },
+  "homepage": "https://github.com/khaledesmail/typed-envs#readme",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "zod": "^3.0.0",
+    "joi": "^17.0.0",
+    "class-validator": "^0.14.0",
+    "class-transformer": "^0.5.0",
+    "dotenv": "^16.0.0"
+  },
+  "peerDependenciesMeta": {
+    "zod": {
+      "optional": true
+    },
+    "joi": {
+      "optional": true
+    },
+    "class-validator": {
+      "optional": true
+    },
+    "class-transformer": {
+      "optional": true
+    },
+    "dotenv": {
+      "optional": false
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.2",
+    "dotenv": "^17.2.3"
+  }
+}
